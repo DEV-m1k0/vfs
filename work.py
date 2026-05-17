@@ -5,11 +5,11 @@ import random
 import os
 
 # -------------------- НАСТРОЙКИ --------------------
-MY_EMAIL = "contreiraspanzo@gmail.com"
-MY_PASSWORD = "Lemb@@@1620#07"
-BASE_URL = "https://vfsglobal.com"
-TARGET_URL = "https://visa.vfsglobal.com/ago/en/bra/login"
-MAX_ATTEMPTS = 3
+MY_EMAIL = os.environ.get("MY_EMAIL", "")
+MY_PASSWORD = os.environ.get("MY_PASSWORD", "")
+BASE_URL = os.environ.get("BASE_URL", "")
+TARGET_URL = os.environ.get("TARGET_URL", "")
+MAX_ATTEMPTS = os.environ.get("MAX_ATTEMPTS", 3)
 
 # Прокси задаётся через переменную окружения PROXY (например, http://user:pass@host:port)
 PROXY = os.environ.get("PROXY", "")
